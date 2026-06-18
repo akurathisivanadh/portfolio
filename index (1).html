@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akurathi Sivanadh — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <span class="nav-logo">AS<span class="dot">.</span></span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#contact" class="nav-cta">Let's Talk</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mm-link">About</a>
+    <a href="#skills" class="mm-link">Skills</a>
+    <a href="#projects" class="mm-link">Projects</a>
+    <a href="#certifications" class="mm-link">Certs</a>
+    <a href="#contact" class="mm-link">Let's Talk</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <canvas id="particleCanvas"></canvas>
+    <div class="hero-content">
+      <p class="hero-eyebrow">
+        <span class="terminal-dot"></span>
+        Available for opportunities
+      </p>
+      <h1 class="hero-name">Akurathi<br/><span class="hero-name-accent">Sivanadh</span></h1>
+      <div class="hero-typewriter">
+        <span class="tw-prefix">&gt; </span>
+        <span id="typewriterText"></span>
+        <span class="tw-cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        B.Tech IT student building AI-powered applications, full-stack systems,
+        and intelligent automation tools that make a real impact.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">4</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">AI</span>
+          <span class="stat-label">Focused Stack</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-label">Who I Am</div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-heading">Building at the intersection of <span class="accent">AI</span> and software</h2>
+          <p>I'm a motivated B.Tech undergraduate in Information Technology with a passion for crafting intelligent, scalable digital products. My focus sits at the crossroads of full-stack development and artificial intelligence — building systems that don't just work, but think.</p>
+          <p>From AI health coaches to legal assistants, I've shipped projects that solve real problems. I move fast, learn faster, and always push toward the edge of what's technically possible.</p>
+          <div class="about-tags">
+            <span class="tag">🤖 AI/ML Enthusiast</span>
+            <span class="tag">🌐 Full-Stack Dev</span>
+            <span class="tag">⚙️ Automation Builder</span>
+            <span class="tag">📚 Lifelong Learner</span>
+          </div>
+        </div>
+        <div class="about-card-wrap">
+          <div class="about-card">
+            <div class="about-card-header">
+              <span class="card-dot red"></span>
+              <span class="card-dot yellow"></span>
+              <span class="card-dot green"></span>
+              <span class="card-file">profile.json</span>
+            </div>
+            <div class="about-card-body">
+              <pre><code>{
+  <span class="json-key">"name"</span>: <span class="json-val">"Akurathi Sivanadh"</span>,
+  <span class="json-key">"degree"</span>: <span class="json-val">"B.Tech IT"</span>,
+  <span class="json-key">"focus"</span>: [
+    <span class="json-val">"AI Development"</span>,
+    <span class="json-val">"Full-Stack"</span>,
+    <span class="json-val">"Automation"</span>
+  ],
+  <span class="json-key">"status"</span>: <span class="json-val">"open_to_work"</span>,
+  <span class="json-key">"location"</span>: <span class="json-val">"India"</span>
+}</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section section-alt">
+    <div class="container">
+      <div class="section-label">What I Use</div>
+      <h2 class="section-heading">Technical <span class="accent">Skills</span></h2>
+
+      <div class="skills-grid">
+        <div class="skill-category">
+          <h3 class="skill-cat-title">Languages</h3>
+          <div class="skill-chips">
+            <span class="chip chip-primary">Python</span>
+            <span class="chip chip-primary">JavaScript</span>
+            <span class="chip chip-primary">C</span>
+            <span class="chip chip-primary">C++</span>
+            <span class="chip chip-primary">SQL</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="skill-cat-title">Frontend</h3>
+          <div class="skill-chips">
+            <span class="chip chip-secondary">React.js</span>
+            <span class="chip chip-secondary">HTML</span>
+            <span class="chip chip-secondary">CSS</span>
+            <span class="chip chip-secondary">Responsive Design</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="skill-cat-title">Tools & Platforms</h3>
+          <div class="skill-chips">
+            <span class="chip chip-tertiary">Git</span>
+            <span class="chip chip-tertiary">GitHub</span>
+            <span class="chip chip-tertiary">VS Code</span>
+            <span class="chip chip-tertiary">AI Dev Tools</span>
+          </div>
+        </div>
+        <div class="skill-category">
+          <h3 class="skill-cat-title">Core Areas</h3>
+          <div class="skill-chips">
+            <span class="chip chip-accent">Full-Stack Dev</span>
+            <span class="chip chip-accent">API Integration</span>
+            <span class="chip chip-accent">Prompt Engineering</span>
+            <span class="chip chip-accent">Database Mgmt</span>
+            <span class="chip chip-accent">UI Development</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-label">What I've Built</div>
+      <h2 class="section-heading">Featured <span class="accent">Projects</span></h2>
+
+      <div class="projects-bento">
+
+        <div class="project-card project-featured" data-index="0">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <span class="project-badge">AI + Health</span>
+            <div class="project-icon">🥗</div>
+          </div>
+          <h3 class="project-title">FULL MEAL.AI</h3>
+          <p class="project-sub">AI Health Coach &amp; Calorie Tracking System</p>
+          <p class="project-desc">An intelligent health assistant that combines calorie tracking, nutrition analysis, and AI-powered personalized recommendations — all in a responsive, user-friendly interface.</p>
+          <ul class="project-features">
+            <li>AI-powered nutrition insights</li>
+            <li>Personalized health recommendations</li>
+            <li>Responsive cross-device interface</li>
+          </ul>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">AI/ML</span>
+            <span class="tech-tag">React</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-index="1">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <span class="project-badge">AI + Legal</span>
+            <div class="project-icon">⚖️</div>
+          </div>
+          <h3 class="project-title">AI Legal Assistant</h3>
+          <p class="project-sub">Intelligent Legal Support Platform</p>
+          <p class="project-desc">An AI-powered platform making legal information accessible through smart query handling and automated response workflows.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">NLP</span>
+            <span class="tech-tag">API</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-index="2">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <span class="project-badge">AI Agent</span>
+            <div class="project-icon">🤖</div>
+          </div>
+          <h3 class="project-title">Jarvis Agent</h3>
+          <p class="project-sub">Smart AI Automation Assistant</p>
+          <p class="project-desc">A versatile AI assistant handling complex automation tasks with intelligent workflow execution, boosting personal and professional productivity.</p>
+          <div class="project-tech">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">Automation</span>
+            <span class="tech-tag">AI</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-index="3">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <span class="project-badge">Full-Stack</span>
+            <div class="project-icon">📋</div>
+          </div>
+          <h3 class="project-title">Attendance Tracker</h3>
+          <p class="project-sub">Digital Attendance Management System</p>
+          <p class="project-desc">A full-featured attendance management system with organized data tracking, reporting, and a smooth responsive UI across all devices.</p>
+          <div class="project-tech">
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">SQL</span>
+            <span class="tech-tag">React</span>
+          </div>
+        </div>
+
+        <div class="project-card project-portfolio" data-index="4">
+          <div class="project-glow"></div>
+          <div class="project-top">
+            <span class="project-badge">UI/UX</span>
+            <div class="project-icon">🎨</div>
+          </div>
+          <h3 class="project-title">Portfolio Website</h3>
+          <p class="project-sub">Modern Personal Portfolio</p>
+          <p class="project-desc">Designed and built a performance-optimized modern portfolio focused on UI/UX excellence and showcasing technical achievements.</p>
+          <div class="project-tech">
+            <span class="tech-tag">HTML/CSS</span>
+            <span class="tech-tag">JavaScript</span>
+            <span class="tech-tag">UI/UX</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications" class="section section-alt">
+    <div class="container">
+      <div class="section-label">Credentials</div>
+      <h2 class="section-heading">Certifications &amp; <span class="accent">Achievements</span></h2>
+
+      <div class="certs-grid">
+        <div class="cert-card">
+          <div class="cert-org">Outskill</div>
+          <div class="cert-name">Generative AI Mastermind</div>
+          <div class="cert-badge cert-badge-gold">✦ Certified</div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-org">Cisco Networking Academy</div>
+          <div class="cert-name">Python Essentials 1</div>
+          <div class="cert-badge cert-badge-blue">✦ Verified Badge</div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-org">Cisco Networking Academy</div>
+          <div class="cert-name">Python Essentials 2</div>
+          <div class="cert-badge cert-badge-blue">✦ Verified Badge</div>
+        </div>
+        <div class="cert-card">
+          <div class="cert-org">Cisco Networking Academy</div>
+          <div class="cert-name">Digital Awareness</div>
+          <div class="cert-badge cert-badge-blue">✦ Verified Badge</div>
+        </div>
+      </div>
+
+      <div class="achievements-title">Cisco Skill Achievements</div>
+      <div class="achievements-wrap">
+        <span class="achievement-pill">Data Types &amp; Variables</span>
+        <span class="achievement-pill">Object-Oriented Programming</span>
+        <span class="achievement-pill">Strings &amp; String Processing</span>
+        <span class="achievement-pill">Modules, Packages &amp; PIP</span>
+        <span class="achievement-pill">Generators, Files &amp; File Processing</span>
+        <span class="achievement-pill">Basic Programming Concepts</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-label">Get In Touch</div>
+      <div class="contact-wrap">
+        <div class="contact-left">
+          <h2 class="section-heading">Let's build something <span class="accent">remarkable</span></h2>
+          <p class="contact-sub">I'm open to internships, freelance projects, collaborations, and full-time opportunities. Whether you have a product idea, a technical challenge, or just want to connect — I'm all ears.</p>
+          <div class="contact-links">
+            <a href="mailto:sivanadhakurathi@gmail.com" class="contact-link">
+              <span class="contact-icon">✉</span>
+              sivanadhakurathi@gmail.com
+            </a>
+            <a href="tel:+919652566594" class="contact-link">
+              <span class="contact-icon">📞</span>
+              +91 9652566594
+            </a>
+            <a href="https://github.com/akurathisivanadh" target="_blank" class="contact-link">
+              <span class="contact-icon">⌥</span>
+              github.com/akurathisivanadh
+            </a>
+            <a href="https://linkedin.com/in/sivanadh-akurathi" target="_blank" class="contact-link">
+              <span class="contact-icon">in</span>
+              Sivanadh Akurathi
+            </a>
+          </div>
+        </div>
+        <div class="contact-right">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="john@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project or opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">Send Message →</button>
+            <div class="form-success" id="formSuccess">✓ Message sent! I'll get back to you soon.</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">AS<span class="dot">.</span></span>
+      <span class="footer-copy">© 2025 Akurathi Sivanadh. Built with passion &amp; pixels.</span>
+      <div class="footer-social">
+        <a href="https://github.com/akurathisivanadh" target="_blank">GitHub</a>
+        <a href="https://linkedin.com/in/sivanadh-akurathi" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
